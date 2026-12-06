@@ -1,8 +1,9 @@
 # KaplanDeriaz3D — Python App
 
-<img width="1920" height="994" alt="image" src="https://github.com/user-attachments/assets/dede5028-0404-4fb4-bb42-24aaf390ea2d" />
+<img width="1920" height="1027" alt="image" src="https://github.com/user-attachments/assets/52a83a3e-6093-4b23-baf5-1ec5fb2daa5b" />
 
-<img width="1918" height="948" alt="image" src="https://github.com/user-attachments/assets/46a2c685-c767-4ac7-8a26-f4d6e44b1afe" />
+<img width="1920" height="1027" alt="image" src="https://github.com/user-attachments/assets/d3c1bc77-1492-4e99-aaac-1c5718098602" />
+
 
 A Python/PySide6 + PyVista application for designing runner blades of **Kaplan** (axial-flow) and **Deriaz** (diagonal-flow) hydraulic turbines
 
